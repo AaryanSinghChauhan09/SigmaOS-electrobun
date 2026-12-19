@@ -1,6 +1,6 @@
 ---
 name: sigmaos-electrobun-maintenance
-description: Maintain SigmaOS-electrobun (system): SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework
+description: "Maintain SigmaOS-electrobun (system): SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework"
 ---
 
 # SigmaOS-electrobun Maintenance & Parity Skill
