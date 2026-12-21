@@ -4,7 +4,7 @@ SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework
 
 ## Overview
 
-`SigmaOS-electrobun` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-electrobun` — SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
