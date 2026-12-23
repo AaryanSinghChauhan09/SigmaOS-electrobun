@@ -3,6 +3,7 @@ name = "SigmaOS-electrobun"
 version = "0.1.0"
 category = "gui-platform"
 description = "SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [consolidation]
