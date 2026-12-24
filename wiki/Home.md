@@ -1,10 +1,10 @@
 # SigmaOS-electrobun
 
-SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework
+Electrobun — ultra-fast Bun-powered desktop app framework
 
 ## Overview
 
-`SigmaOS-electrobun` — SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework. It follows the fleet-wide
+`SigmaOS-electrobun` — Electrobun — ultra-fast Bun-powered desktop app framework. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

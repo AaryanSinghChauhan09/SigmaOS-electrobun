@@ -1,6 +1,6 @@
 # SigmaOS-electrobun
 
-- **Description:** SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework
+- **Description:** Electrobun — ultra-fast Bun-powered desktop app framework
 - **Language:** Rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~384 non-empty LOC
 - **Tests:** inline/unit tests detected

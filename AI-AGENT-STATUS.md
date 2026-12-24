@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-electrobun
-- **Description:** SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework
+- **Description:** Electrobun — ultra-fast Bun-powered desktop app framework
 - **Implementation:** Rust — 2 source file(s), ~384 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Consolidated
 - **Tests:** no `tests/` dir · **CI workflows:** 1

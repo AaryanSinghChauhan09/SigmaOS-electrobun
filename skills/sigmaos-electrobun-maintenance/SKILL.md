@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-electrobun` code, tests, manifests, o
 |-------|-------|
 | **Name** | `SigmaOS-electrobun` |
 | **Kebab** | `electrobun` |
-| **Description** | SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework |
+| **Description** | Electrobun — ultra-fast Bun-powered desktop app framework |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | gui-platform |

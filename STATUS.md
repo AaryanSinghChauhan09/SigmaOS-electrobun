@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework
+- **Description:** Electrobun — ultra-fast Bun-powered desktop app framework
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-electrobun` · Version `0.1.0` · Kind `-electrobun` · Category `gui-platform`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

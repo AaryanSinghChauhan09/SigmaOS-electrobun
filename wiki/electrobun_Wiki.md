@@ -1,6 +1,6 @@
 # SigmaOS-electrobun Component Wiki
 
-SigmaOS Electrobun — ultra-fast Bun-powered desktop app framework
+Electrobun — ultra-fast Bun-powered desktop app framework
 
 ## Overview
 
